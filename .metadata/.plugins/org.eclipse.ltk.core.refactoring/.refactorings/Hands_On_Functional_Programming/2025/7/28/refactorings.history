@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;single.StsticMethod.java&apos; to &apos;StaticMethod.java&apos;&#x0D;&#x0A;- Original project: &apos;Hands_On_Functional_Programming&apos;&#x0D;&#x0A;- Original element: &apos;single.StsticMethod.java&apos;&#x0D;&#x0A;- Renamed element: &apos;single.StaticMethod.java&apos;" description="Rename compilation unit &apos;StsticMethod.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;single{StsticMethod.java" name="StaticMethod.java" references="false" stamp="1752045781567" version="1.0"/>
+</session>

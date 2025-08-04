@@ -1,0 +1,11 @@
+package runnables;
+
+public class Main {
+	public static Data data = new Data();
+	public static void main(String[] args) {
+		for(int i=0;i<1000;i++) {
+		data.setData(43);
+		System.out.println(data.getData());}
+	}
+	
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;app.Gusser&apos; to &apos;Guesser&apos;&#x0D;&#x0A;- Original project: &apos;Class_On_Hangman&apos;&#x0D;&#x0A;- Original element: &apos;app.Gusser&apos;&#x0D;&#x0A;- Renamed element: &apos;app.Guesser&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Gusser&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;app{Gusser.java[Gusser" matchStrategy="1" name="Guesser" qualified="false" references="true" similarDeclarations="false" stamp="1751017154948" textual="false" version="1.0"/>
+</session>

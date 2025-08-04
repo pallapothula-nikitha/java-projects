@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="conditionHistory">
+		<item key="conditionHistoryEntry_0" value="s.getFname().equals(&quot;Lucky &quot;)"/>
+		<item key="conditionHistoryEntryCount" value="3"/>
+		<item key="conditionHistoryEntry_1" value="s.getFname().equals(&quot;Lucky&quot;)"/>
+		<item key="conditionHistoryEntry_2" value="s.getFname().equals(&quot;lucky&quot;)"/>
+	</section>
+	<section name="AddExceptionDialog">
+		<item key="caughtChecked" value="true"/>
+		<item key="uncaughtChecked" value="true"/>
+	</section>
+	<section name="expressionHistory">
+	</section>
+</section>
